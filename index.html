@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Zinia!</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #fdf6e3;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        
+        .mainHeader {
+            background-color: #ffb6c1;
+            padding: 40px 20px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .messageSection {
+            background-color: white;
+            padding: 30px;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            font-size: 1.1em;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        .mediaSection {
+            margin: 40px 0;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .photoGallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+
+        .photoCard {
+            width: 30%;
+            min-width: 250px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .photoCard img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        .caption {
+            margin-top: 10px;
+            font-style: italic;
+            color: #555;
+        }
+
+        video {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        .questionnaire {
+            background-color: #ffe4e1;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btnYes {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .btnNo {
+            background-color: #f44336;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        #feedbackMsg {
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+
+    <audio id="bgMusic" autoplay loop>
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="mainHeader">
+        <h1>Happy Birthday Zinia!</h1>
+    </div>
+
+    <div class="container">
+        
+        <div class="messageSection">
+            <p>I wanted this wish to be a little different and more personal so I made you a website (on which you are reading it) and there are other stuff too as you go along. I am very excited, hope you like the effort. And genuinely, I hope your day has been a great one and that this year continues to be kind to you inshallah. You deserve a good one. Take care and HAPPY BIRTHDAY!</p>
+        </div>
+
+        <div class="mediaSection">
+            <h2>BTS Video</h2>
+            <video controls>
+                <source src="vid1.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div class="mediaSection">
+            <h2>Memories</h2>
+            <div class="photoGallery">
+                <div class="photoCard">
+                    <img src="mem1.jpeg" alt="Memory 1">
+                    <p class="caption">Sindbad🚗🏁</p>
+                </div>
+                <div class="photoCard">
+                    <img src="mem2.jpeg" alt="Memory 2">
+                    <p class="caption">haji sb🤲🏿</p>
+                </div>
+                <div class="photoCard">
+                    <img src="mem3.jpeg" alt="Memory 3">
+                    <p class="caption">random memory but yes</p>
+                </div>
+                <div class="photoCard">
+                    <img src="mem4.jpeg" alt="Memory 4">
+                    <p class="caption">first ever shahalmi trip i think</p>
+                </div>
+                <div class="photoCard">
+                    <img src="mem5.jpeg" alt="Memory 5">
+                    <p class="caption">nca degree show to nca🥵</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="questionnaire">
+            <h2>Did you like this birthday surprise?</h2>
+            <button class="btnYes" onclick="giveFeedback('Yay!')">Yes</button>
+            <button class="btnNo">No</button>
+            <p id="feedbackMsg"></p>
+        </div>
+
+    </div>
+
+    <script>
+        function giveFeedback(message) {
+            document.getElementById('feedbackMsg').innerText = message;
+        }
+        
+        window.addEventListener('click', () => {
+            document.getElementById('bgMusic').play();
+        }, { once: true });
+    </script>
+</body>
+</html>
